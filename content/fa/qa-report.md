@@ -5,8 +5,8 @@
 | metric | value |
 |---|---|
 | chapters | 155 |
-| blocks | 1447 |
-| source → extracted chars | 251,068 → 251,611 (0.0% lost) |
+| blocks | 1563 |
+| source → extracted chars | 239,101 → 239,281 (0.0% lost) |
 | print page markers | 247 |
 | footnote refs / bodies | 78 / 78 |
 
@@ -17,8 +17,8 @@
 ## Warnings (4)
 
 - duplicate chapter title x2: اشكال ديگر
-- 3 paragraph(s) shorter than 12 chars — check for fragments
-- 17 chapter(s) with <=2 blocks
+- 199 paragraph(s) shorter than 12 chars — check for fragments
+- 28 chapter(s) with <=2 blocks
 - back-matter chapter(s), decide keep/mark: فهرست ها; فهرست اهم كتب و مقالاتى كه براى نوشتن حواشى اين كتاب و مقدمه از آنها استفاده شده و نام آنها ذيل حواشى آمده است.; فهرست کتاب
 
 ---
